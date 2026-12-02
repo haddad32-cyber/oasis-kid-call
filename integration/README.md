@@ -1,6 +1,8 @@
 # Kid Call site integration
 
-**Review status, 1 December 2026.** The working name is Kid Call, the proposed public repository is `haddad32-cyber/oasis-kid-call`, and the product path is `/products/kid-call/`. Direct HTTP reads returned 404 for both the slash and slashless product URL. The GitHub repository lookup returned 404 and the owner-scoped repository search returned no match. Both shared patches are local. The GitHub link inside the site patch becomes usable after the corresponding repository is public.
+**Published December 2, 2026.** The [product page](https://oasisagritech.org/products/kid-call/) and [GitHub repository](https://github.com/haddad32-cyber/oasis-kid-call) are public. The rendered Oasis homepage links the product and build kit. All twelve product assets matched the release bytes, and the live catalog contained eight distinct entries. The shared index and catalog changes are recorded in [website commit 958f325](https://github.com/haddad32-cyber/oasisagritech-website/commit/958f325) and [Drumline commit 97ee019](https://github.com/haddad32-cyber/oasis-drumline/commit/97ee019).
+
+**Pre-publication review, December 1, 2026.** The working name is Kid Call, the proposed public repository is `haddad32-cyber/oasis-kid-call`, and the product path is `/products/kid-call/`. Direct HTTP reads returned 404 for both the slash and slashless product URL. The GitHub repository lookup returned 404 and the owner-scoped repository search returned no match. Both shared patches are local. The GitHub link inside the site patch becomes usable after the corresponding repository is public.
 
 ## What serves each page
 
