@@ -1,0 +1,1040 @@
+{
+  "schema": "kid-call.bench-report/1",
+  "provenance": "SYNTHETIC deterministic harmonic tones. No animals, microphones or reunion observations.",
+  "algorithm": "1.0.0",
+  "threshold": {
+    "maxDistance": 0.55,
+    "minMargin": 0.1
+  },
+  "development": {
+    "attempts": 18,
+    "accepted": 11,
+    "correct": 11,
+    "unknown": 6,
+    "unknownAccepted": 0,
+    "coverage": 0.61111,
+    "acceptedAccuracy": 1,
+    "unknownFalseAcceptance": 0,
+    "wrongSuggestionsPerQuery": 0
+  },
+  "developmentDistanceReliability": [
+    {
+      "minInclusive": 0,
+      "maxExclusive": 0.25,
+      "n": 5,
+      "observedCorrectFraction": 1
+    },
+    {
+      "minInclusive": 0.25,
+      "maxExclusive": 0.55,
+      "n": 6,
+      "observedCorrectFraction": 1
+    },
+    {
+      "minInclusive": 0.55,
+      "maxExclusive": 1.1,
+      "n": 0,
+      "observedCorrectFraction": null
+    },
+    {
+      "minInclusive": 1.1,
+      "maxExclusive": null,
+      "n": 6,
+      "observedCorrectFraction": 0
+    }
+  ],
+  "heldOut": {
+    "attempts": 32,
+    "accepted": 20,
+    "correct": 14,
+    "unknown": 16,
+    "unknownAccepted": 6,
+    "coverage": 0.625,
+    "acceptedAccuracy": 0.7,
+    "unknownFalseAcceptance": 0.375,
+    "wrongSuggestionsPerQuery": 0.1875
+  },
+  "sessionBootstrap95": {
+    "coverage": [
+      0.53125,
+      0.71875
+    ],
+    "acceptedAccuracy": [
+      0.6,
+      0.82353
+    ],
+    "unknownFalseAcceptance": [
+      0.1875,
+      0.5
+    ],
+    "wrongSuggestionsPerQuery": [
+      0.09375,
+      0.25
+    ]
+  },
+  "accuracyCoverage": [
+    {
+      "maxDistance": 0.25,
+      "minMargin": 0.1,
+      "attempts": 32,
+      "accepted": 11,
+      "correct": 8,
+      "unknown": 16,
+      "unknownAccepted": 3,
+      "coverage": 0.34375,
+      "acceptedAccuracy": 0.72727,
+      "unknownFalseAcceptance": 0.1875,
+      "wrongSuggestionsPerQuery": 0.09375
+    },
+    {
+      "maxDistance": 0.4,
+      "minMargin": 0.1,
+      "attempts": 32,
+      "accepted": 17,
+      "correct": 11,
+      "unknown": 16,
+      "unknownAccepted": 6,
+      "coverage": 0.53125,
+      "acceptedAccuracy": 0.64706,
+      "unknownFalseAcceptance": 0.375,
+      "wrongSuggestionsPerQuery": 0.1875
+    },
+    {
+      "maxDistance": 0.55,
+      "minMargin": 0.1,
+      "attempts": 32,
+      "accepted": 20,
+      "correct": 14,
+      "unknown": 16,
+      "unknownAccepted": 6,
+      "coverage": 0.625,
+      "acceptedAccuracy": 0.7,
+      "unknownFalseAcceptance": 0.375,
+      "wrongSuggestionsPerQuery": 0.1875
+    },
+    {
+      "maxDistance": 0.8,
+      "minMargin": 0.1,
+      "attempts": 32,
+      "accepted": 20,
+      "correct": 14,
+      "unknown": 16,
+      "unknownAccepted": 6,
+      "coverage": 0.625,
+      "acceptedAccuracy": 0.7,
+      "unknownFalseAcceptance": 0.375,
+      "wrongSuggestionsPerQuery": 0.1875
+    },
+    {
+      "maxDistance": 1.1,
+      "minMargin": 0.1,
+      "attempts": 32,
+      "accepted": 20,
+      "correct": 14,
+      "unknown": 16,
+      "unknownAccepted": 6,
+      "coverage": 0.625,
+      "acceptedAccuracy": 0.7,
+      "unknownFalseAcceptance": 0.375,
+      "wrongSuggestionsPerQuery": 0.1875
+    }
+  ],
+  "simulatedNearNeighbour": {
+    "attempts": 8,
+    "accepted": 6,
+    "correct": 0,
+    "unknown": 8,
+    "unknownAccepted": 6,
+    "coverage": 0.75,
+    "acceptedAccuracy": 0,
+    "unknownFalseAcceptance": 0.75,
+    "wrongSuggestionsPerQuery": 0.75
+  },
+  "wrongAssignmentsPerAttemptedReunion": null,
+  "timeToConfirmedReunionSeconds": null,
+  "fieldObservation": "No handler, newborn, sibling, reunion times or confirmed outcomes in the fixture.",
+  "inputs": [
+    {
+      "split": "enroll",
+      "sessionId": "enroll-1",
+      "recordingId": "enroll-1-A",
+      "recordedAt": "2026-01-01T08:00:00.000Z",
+      "seed": 1,
+      "device": "flat",
+      "observedId": "A",
+      "fingerprint": "8000-5983-f7eee068"
+    },
+    {
+      "split": "enroll",
+      "sessionId": "enroll-1",
+      "recordingId": "enroll-1-B",
+      "recordedAt": "2026-01-01T08:00:00.000Z",
+      "seed": 1,
+      "device": "flat",
+      "observedId": "B",
+      "fingerprint": "8000-6383-63a983e6"
+    },
+    {
+      "split": "enroll",
+      "sessionId": "enroll-2",
+      "recordingId": "enroll-2-A",
+      "recordedAt": "2026-01-01T09:00:00.000Z",
+      "seed": 2,
+      "device": "flat",
+      "observedId": "A",
+      "fingerprint": "8000-5885-3bd56135"
+    },
+    {
+      "split": "enroll",
+      "sessionId": "enroll-2",
+      "recordingId": "enroll-2-B",
+      "recordedAt": "2026-01-01T09:00:00.000Z",
+      "seed": 2,
+      "device": "flat",
+      "observedId": "B",
+      "fingerprint": "8000-6285-2ec8bc7a"
+    },
+    {
+      "split": "enroll",
+      "sessionId": "enroll-3",
+      "recordingId": "enroll-3-A",
+      "recordedAt": "2026-01-01T10:00:00.000Z",
+      "seed": 3,
+      "device": "flat",
+      "observedId": "A",
+      "fingerprint": "8000-6049-d6231984"
+    },
+    {
+      "split": "enroll",
+      "sessionId": "enroll-3",
+      "recordingId": "enroll-3-B",
+      "recordedAt": "2026-01-01T10:00:00.000Z",
+      "seed": 3,
+      "device": "flat",
+      "observedId": "B",
+      "fingerprint": "8000-6449-f5d14ca4"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-1",
+      "recordingId": "dev-1-A",
+      "recordedAt": "2026-01-02T08:00:00.000Z",
+      "seed": 12,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-5988-84d3fc19"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-1",
+      "recordingId": "dev-1-B",
+      "recordedAt": "2026-01-02T08:00:00.000Z",
+      "seed": 12,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6388-f942912"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-1",
+      "recordingId": "dev-1-strangerDev",
+      "recordedAt": "2026-01-02T08:00:00.000Z",
+      "seed": 12,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7428-c4118f5c"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-2",
+      "recordingId": "dev-2-A",
+      "recordedAt": "2026-01-02T09:00:00.000Z",
+      "seed": 13,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-5883-9dd96f99"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-2",
+      "recordingId": "dev-2-B",
+      "recordedAt": "2026-01-02T09:00:00.000Z",
+      "seed": 13,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6283-b20e3ef0"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-2",
+      "recordingId": "dev-2-strangerDev",
+      "recordedAt": "2026-01-02T09:00:00.000Z",
+      "seed": 13,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7323-3ee067c6"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-3",
+      "recordingId": "dev-3-A",
+      "recordedAt": "2026-01-02T10:00:00.000Z",
+      "seed": 14,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-6044-2fe50e3a"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-3",
+      "recordingId": "dev-3-B",
+      "recordedAt": "2026-01-02T10:00:00.000Z",
+      "seed": 14,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6444-86121cf5"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-3",
+      "recordingId": "dev-3-strangerDev",
+      "recordedAt": "2026-01-02T10:00:00.000Z",
+      "seed": 14,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7484-8c49fe86"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-4",
+      "recordingId": "dev-4-A",
+      "recordedAt": "2026-01-02T11:00:00.000Z",
+      "seed": 15,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-6104-bf7047e8"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-4",
+      "recordingId": "dev-4-B",
+      "recordedAt": "2026-01-02T11:00:00.000Z",
+      "seed": 15,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6504-f80f7d05"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-4",
+      "recordingId": "dev-4-strangerDev",
+      "recordedAt": "2026-01-02T11:00:00.000Z",
+      "seed": 15,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7544-413794ef"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-5",
+      "recordingId": "dev-5-A",
+      "recordedAt": "2026-01-02T12:00:00.000Z",
+      "seed": 16,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-5927-4ccc6b22"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-5",
+      "recordingId": "dev-5-B",
+      "recordedAt": "2026-01-02T12:00:00.000Z",
+      "seed": 16,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6327-b8fc3091"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-5",
+      "recordingId": "dev-5-strangerDev",
+      "recordedAt": "2026-01-02T12:00:00.000Z",
+      "seed": 16,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7367-4577f3d1"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-6",
+      "recordingId": "dev-6-A",
+      "recordedAt": "2026-01-02T13:00:00.000Z",
+      "seed": 17,
+      "device": "rounded",
+      "observedId": "A",
+      "fingerprint": "8000-5916-b9e3b3ac"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-6",
+      "recordingId": "dev-6-B",
+      "recordedAt": "2026-01-02T13:00:00.000Z",
+      "seed": 17,
+      "device": "rounded",
+      "observedId": "B",
+      "fingerprint": "8000-6316-9ca7ac2b"
+    },
+    {
+      "split": "dev",
+      "sessionId": "dev-6",
+      "recordingId": "dev-6-strangerDev",
+      "recordedAt": "2026-01-02T13:00:00.000Z",
+      "seed": 17,
+      "device": "rounded",
+      "observedId": "strangerDev",
+      "fingerprint": "8000-7356-fb403e98"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-1",
+      "recordingId": "test-1-A",
+      "recordedAt": "2026-01-03T08:00:00.000Z",
+      "seed": 41,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-6065-98236cf9"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-1",
+      "recordingId": "test-1-B",
+      "recordedAt": "2026-01-03T08:00:00.000Z",
+      "seed": 41,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6465-d704d898"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-1",
+      "recordingId": "test-1-near",
+      "recordedAt": "2026-01-03T08:00:00.000Z",
+      "seed": 41,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6225-74da7c4f"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-1",
+      "recordingId": "test-1-strangerTest",
+      "recordedAt": "2026-01-03T08:00:00.000Z",
+      "seed": 41,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7105-de918941"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-2",
+      "recordingId": "test-2-A",
+      "recordedAt": "2026-01-03T09:00:00.000Z",
+      "seed": 42,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-5891-814f1d69"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-2",
+      "recordingId": "test-2-B",
+      "recordedAt": "2026-01-03T09:00:00.000Z",
+      "seed": 42,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6291-907ffca6"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-2",
+      "recordingId": "test-2-near",
+      "recordedAt": "2026-01-03T09:00:00.000Z",
+      "seed": 42,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6051-23b39f3f"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-2",
+      "recordingId": "test-2-strangerTest",
+      "recordedAt": "2026-01-03T09:00:00.000Z",
+      "seed": 42,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-6931-de10288"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-3",
+      "recordingId": "test-3-A",
+      "recordedAt": "2026-01-03T10:00:00.000Z",
+      "seed": 43,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-5965-444092ab"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-3",
+      "recordingId": "test-3-B",
+      "recordedAt": "2026-01-03T10:00:00.000Z",
+      "seed": 43,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6365-4269b7f7"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-3",
+      "recordingId": "test-3-near",
+      "recordedAt": "2026-01-03T10:00:00.000Z",
+      "seed": 43,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6125-1d6d248e"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-3",
+      "recordingId": "test-3-strangerTest",
+      "recordedAt": "2026-01-03T10:00:00.000Z",
+      "seed": 43,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7005-bd9a5b02"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-4",
+      "recordingId": "test-4-A",
+      "recordedAt": "2026-01-03T11:00:00.000Z",
+      "seed": 44,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-6119-cb92e681"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-4",
+      "recordingId": "test-4-B",
+      "recordedAt": "2026-01-03T11:00:00.000Z",
+      "seed": 44,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6519-7422ac67"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-4",
+      "recordingId": "test-4-near",
+      "recordedAt": "2026-01-03T11:00:00.000Z",
+      "seed": 44,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6279-b7509d0a"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-4",
+      "recordingId": "test-4-strangerTest",
+      "recordedAt": "2026-01-03T11:00:00.000Z",
+      "seed": 44,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7159-1ff635fb"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-5",
+      "recordingId": "test-5-A",
+      "recordedAt": "2026-01-03T12:00:00.000Z",
+      "seed": 45,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-6002-80a73fba"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-5",
+      "recordingId": "test-5-B",
+      "recordedAt": "2026-01-03T12:00:00.000Z",
+      "seed": 45,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6402-36c31acb"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-5",
+      "recordingId": "test-5-near",
+      "recordedAt": "2026-01-03T12:00:00.000Z",
+      "seed": 45,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6162-64ffe7ea"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-5",
+      "recordingId": "test-5-strangerTest",
+      "recordedAt": "2026-01-03T12:00:00.000Z",
+      "seed": 45,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7042-396a2bcf"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-6",
+      "recordingId": "test-6-A",
+      "recordedAt": "2026-01-03T13:00:00.000Z",
+      "seed": 46,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-5881-596e9e50"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-6",
+      "recordingId": "test-6-B",
+      "recordedAt": "2026-01-03T13:00:00.000Z",
+      "seed": 46,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6281-e7fdc097"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-6",
+      "recordingId": "test-6-near",
+      "recordedAt": "2026-01-03T13:00:00.000Z",
+      "seed": 46,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6041-7b27b977"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-6",
+      "recordingId": "test-6-strangerTest",
+      "recordedAt": "2026-01-03T13:00:00.000Z",
+      "seed": 46,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-6921-987534d8"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-7",
+      "recordingId": "test-7-A",
+      "recordedAt": "2026-01-03T14:00:00.000Z",
+      "seed": 47,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-6031-743a5d70"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-7",
+      "recordingId": "test-7-B",
+      "recordedAt": "2026-01-03T14:00:00.000Z",
+      "seed": 47,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6431-94f976da"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-7",
+      "recordingId": "test-7-near",
+      "recordedAt": "2026-01-03T14:00:00.000Z",
+      "seed": 47,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6191-8b67fe09"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-7",
+      "recordingId": "test-7-strangerTest",
+      "recordedAt": "2026-01-03T14:00:00.000Z",
+      "seed": 47,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7071-1a6880c5"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-8",
+      "recordingId": "test-8-A",
+      "recordedAt": "2026-01-03T15:00:00.000Z",
+      "seed": 48,
+      "device": "soft",
+      "observedId": "A",
+      "fingerprint": "8000-6111-674bd4d8"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-8",
+      "recordingId": "test-8-B",
+      "recordedAt": "2026-01-03T15:00:00.000Z",
+      "seed": 48,
+      "device": "soft",
+      "observedId": "B",
+      "fingerprint": "8000-6511-f7b92d62"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-8",
+      "recordingId": "test-8-near",
+      "recordedAt": "2026-01-03T15:00:00.000Z",
+      "seed": 48,
+      "device": "soft",
+      "observedId": "near",
+      "fingerprint": "8000-6271-c1d7da23"
+    },
+    {
+      "split": "test",
+      "sessionId": "test-8",
+      "recordingId": "test-8-strangerTest",
+      "recordedAt": "2026-01-03T15:00:00.000Z",
+      "seed": 48,
+      "device": "soft",
+      "observedId": "strangerTest",
+      "fingerprint": "8000-7151-3a1d1268"
+    }
+  ],
+  "heldOutPredictions": [
+    {
+      "sessionId": "test-1",
+      "recordingId": "test-1-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.44507,
+      "margin": 0.59877,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-1",
+      "recordingId": "test-1-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.47689,
+      "margin": 0.07395,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-1",
+      "recordingId": "test-1-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.33458,
+      "margin": 0.45534,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-1",
+      "recordingId": "test-1-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 2.36191,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-2",
+      "recordingId": "test-2-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.18337,
+      "margin": 0.56646,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-2",
+      "recordingId": "test-2-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.12393,
+      "margin": 0.57768,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-2",
+      "recordingId": "test-2-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.30559,
+      "margin": 0.15295,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-2",
+      "recordingId": "test-2-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 3.28037,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-3",
+      "recordingId": "test-3-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.27471,
+      "margin": 0.58634,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-3",
+      "recordingId": "test-3-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.26618,
+      "margin": 0.32039,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-3",
+      "recordingId": "test-3-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.19267,
+      "margin": 0.37272,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-3",
+      "recordingId": "test-3-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 3.09423,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-4",
+      "recordingId": "test-4-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.37568,
+      "margin": 0.59734,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-4",
+      "recordingId": "test-4-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.40701,
+      "margin": 0.15596,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-4",
+      "recordingId": "test-4-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.26358,
+      "margin": 0.45366,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-4",
+      "recordingId": "test-4-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 2.66029,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-5",
+      "recordingId": "test-5-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.13587,
+      "margin": 0.45809,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-5",
+      "recordingId": "test-5-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.10107,
+      "margin": 0.71269,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-5",
+      "recordingId": "test-5-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "B",
+      "distance": 0.33786,
+      "margin": 0.09524,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-5",
+      "recordingId": "test-5-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 3.47566,
+      "margin": 0.29427,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-6",
+      "recordingId": "test-6-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.42035,
+      "margin": 0.6662,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-6",
+      "recordingId": "test-6-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.45108,
+      "margin": 0.01432,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-6",
+      "recordingId": "test-6-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.22198,
+      "margin": 0.58762,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-6",
+      "recordingId": "test-6-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 2.51237,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-7",
+      "recordingId": "test-7-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.23569,
+      "margin": 0.58396,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-7",
+      "recordingId": "test-7-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.2053,
+      "margin": 0.43728,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-7",
+      "recordingId": "test-7-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.22324,
+      "margin": 0.29866,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-7",
+      "recordingId": "test-7-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 3.19067,
+      "margin": 0.29426,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-8",
+      "recordingId": "test-8-A",
+      "observedId": "A",
+      "known": true,
+      "closest": "A",
+      "distance": 0.12252,
+      "margin": 0.56419,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-8",
+      "recordingId": "test-8-B",
+      "observedId": "B",
+      "known": true,
+      "closest": "B",
+      "distance": 0.15503,
+      "margin": 0.58665,
+      "accepted": true
+    },
+    {
+      "sessionId": "test-8",
+      "recordingId": "test-8-near",
+      "observedId": "near",
+      "known": false,
+      "closest": "A",
+      "distance": 0.34184,
+      "margin": 0.04235,
+      "accepted": false
+    },
+    {
+      "sessionId": "test-8",
+      "recordingId": "test-8-strangerTest",
+      "observedId": "strangerTest",
+      "known": false,
+      "closest": "B",
+      "distance": 3.35683,
+      "margin": 0.29426,
+      "accepted": false
+    }
+  ]
+}

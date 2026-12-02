@@ -1,0 +1,13 @@
+{
+  "name": "oasis-kid-call",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {"directory": "./website", "html_handling": "auto-trailing-slash", "not_found_handling": "none"},
+  "routes": [
+    {"pattern": "oasisagritech.org/products/kid-call", "zone_name": "oasisagritech.org"},
+    {"pattern": "oasisagritech.org/products/kid-call/*", "zone_name": "oasisagritech.org"},
+    {"pattern": "www.oasisagritech.org/products/kid-call", "zone_name": "oasisagritech.org"},
+    {"pattern": "www.oasisagritech.org/products/kid-call/*", "zone_name": "oasisagritech.org"}
+  ]
+}

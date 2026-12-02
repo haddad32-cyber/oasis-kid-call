@@ -1,0 +1,15 @@
+{
+  "schema": "kid-call.fixture-design/1",
+  "provenance": "SYNTHETIC deterministic harmonic tones. No animals, microphones or reunion observations.",
+  "enrolled": ["A", "B"],
+  "maxAgeDays": 7,
+  "splits": [
+    {"name":"enroll","day":1,"sessions":3,"seedStart":1,"voices":["A","B"],"device":"flat"},
+    {"name":"dev","day":2,"sessions":6,"seedStart":12,"voices":["A","B","strangerDev"],"device":"rounded"},
+    {"name":"test","day":3,"sessions":8,"seedStart":41,"voices":["A","B","near","strangerTest"],"device":"soft"}
+  ],
+  "maxDistanceGrid": [0.25, 0.4, 0.55, 0.8, 1.1],
+  "minMarginGrid": [0.10, 0.22, 0.35],
+  "requiredDevelopmentAccuracy": 1.0,
+  "requiredDevelopmentUnknownFalseAcceptance": 0.0
+}
