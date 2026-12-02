@@ -1,0 +1,5 @@
+*.json text eol=lf
+*.patch text eol=lf
+*.wav binary
+*.pdf binary
+*.zip binary
