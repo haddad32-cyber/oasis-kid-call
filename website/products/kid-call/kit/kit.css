@@ -2,3 +2,4 @@
 
 @media screen{html{color-scheme:dark;color:#eee6d6;background:#15122e}header,footer,th,td,.field{border-color:#49415d}header span,figcaption,footer{color:#b9b0c9}a,th{color:#ffd090}.sheet,.callout,figure{background:#211c45;border-color:#49415d}.callout{border-left-color:#f6a43a}thead{background:#2b2559}button{background:#f6a43a;color:#15122e}}
 .log table,.letter .fields{margin-top:.8rem}.kids{min-width:0}.fold{border-left:2px dashed #62776c}.totals{font-weight:600}.letter ul{padding-inline-start:1.3rem}[dir=rtl]{text-align:right}[dir=rtl] .field{text-align:right}@media print{.log td{height:7.2mm;padding:0 2mm}.log th{padding:1.5mm 2mm;font-size:9pt}.log .fields .field{min-height:8mm}.kids td{height:6.5mm}.letter{font-size:11pt}.letter .field{min-height:12mm}}@media screen{.fold{border-left-color:#ffd090}}
+@media print{.letter[lang=ar]{font-size:12.5pt}}

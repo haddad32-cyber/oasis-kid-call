@@ -11,6 +11,15 @@ Stage: Research prototype, field study pending. Everything measured so far is on
 
 Live page: https://oasisagritech.org/products/kid-call/
 
+## First farm visit pack
+
+`website/products/kid-call/kit/visit.html` is the one-person plan for the first real herd test
+(Hicham does it alone; no herd lined up yet as of 2026-12-02). With it: `kit/call-log.html`
+(printable, two days, fold-under answer strip) and `kit/farm-request.html` (Arabic + English
+letter; no payment or equipment promised). Farm audio goes in `Documents\kid-call-visits\`,
+never in this repo. Design: `docs/superpowers/specs/2026-12-02-first-farm-visit-pack-design.md`.
+`tests/kit-pages.test.cjs` checks kit nav, links and key wording.
+
 ## How the site is served
 
 - The product page and kit (`website/products/kid-call/`) are served by this repo's **own**

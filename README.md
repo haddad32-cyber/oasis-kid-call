@@ -49,7 +49,7 @@ The report separates field and synthetic inputs, counts missing confirmations, a
 
 ## Build and run the study
 
-[Field kit, parts and assembly drawing](website/products/kid-call/kit/index.html) · [Printable two-page PDF](website/products/kid-call/kit/cards.pdf) · [Research, dataset rights and field protocol](website/products/kid-call/kit/protocol.html)
+[First farm visit: one-person plan, call log and farm letter](website/products/kid-call/kit/visit.html) · [Field kit, parts and assembly drawing](website/products/kid-call/kit/index.html) · [Printable two-page PDF](website/products/kid-call/kit/cards.pdf) · [Research, dataset rights and field protocol](website/products/kid-call/kit/protocol.html)
 
 Start with one documented herd, the existing phone and four independently identified kids. During ordinary care, enroll three and reserve one entire animal as unfamiliar. Reobserve on another day. Record who actually called, how the observer verified it, and how often overlap makes that impossible. Include a twin pair if available. If the observer cannot reliably label a spontaneous caller, stop before purchasing a microphone. Acquire a second device only for a later paired-device check. Neither recording nor verification should delay routine care.
 
