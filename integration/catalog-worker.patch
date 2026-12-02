@@ -9,8 +9,8 @@ index 3418848..e16dc83 100644
 +const KID_CALL = {
 +  id: "kid-call",
 +  name: "Kid Call",
-+  subject: "Goat calls Â· synthetic tone illustration",
-+  stage: "Research prototype Â· field study pending",
++  subject: "Newborn goat calls",
++  stage: "Research prototype · field study pending",
 +  stageColor: "#f6a43a",
 +  summary: "A phone compares a newborn goat's bleat with enrolled calls. A handler checks a candidate and follows an independently verified record to its dam. The listening lab uses synthetic tones.",
 +  url: "/products/kid-call/",
