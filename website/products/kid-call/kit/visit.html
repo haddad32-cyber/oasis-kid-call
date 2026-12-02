@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>First farm visit | Kid Call · Oasis Agritech</title><link rel="stylesheet" href="kit.css"></head><body><header><a href="../index.html">Oasis Agritech <span>/ Kid Call</span></a><nav aria-label="Research kit"><a href="visit.html">First visit</a><a href="index.html">Field kit</a><a href="protocol.html">Protocol</a><a href="cards.html">Trial cards</a></nav></header><main><h1>First farm visit</h1>
+<p class="intro">One person, one phone, four kids, two short visits on different days. This page takes you from finding a farm to deciding whether Kid Call is worth a bigger trial.</p>
+<div class="callout"><strong>This is a feasibility check, not a result.</strong> A handful of calls from four kids can show whether the idea is workable on a real farm. It cannot measure how accurate Kid Call is. Never separate, move, hold or prompt a kid to get a recording, and never delay normal care.</div>
+
+<h2 id="answers">What this visit answers</h2>
+<ol><li><strong>Can you tell which kid made each call?</strong> If you cannot, stop here, before buying any microphone. Better sound cannot fix a wrong label.</li>
+<li><strong>Are there enough clean, single calls</strong> from each kid to enroll it in the notebook?</li>
+<li>Only if 1 and 2 pass: <strong>on a second day, does the notebook pick the right kid</strong> or say “uncertain”, and does it refuse the stranger kid it never heard?</li></ol>
+
+<h3>Go / stop rules</h3>
+<p>These are set before any visit, so the result cannot bend them.</p>
+<div class="scroll"><table><thead><tr><th>When</th><th>Question</th><th>Rule</th></tr></thead><tbody>
+<tr><td>After Day 1</td><td>Can you label the caller?</td><td><strong>Stop</strong> if fewer than half of the calls you heard could be marked <em>Sure</em>, or if you could never tell twins apart. Rethink how calls are labelled (a second person, a better position) before trying again.</td></tr>
+<tr><td>After Day 1</td><td>Enough calls?</td><td><strong>Repeat Day 1</strong> if any enrolled kid has fewer than 3 calls marked <em>Sure</em>.</td></tr>
+<tr><td>After Day 2</td><td>Enrolled kids</td><td>Write down right, wrong or uncertain for each call. With so few calls, list them; do not quote a percentage.</td></tr>
+<tr><td>After Day 2</td><td>Stranger kid</td><td>Any stranger call given a confident kid name is a warning. Write it down plainly.</td></tr>
+<tr><td>After Day 2</td><td>Continue?</td><td><strong>Go to a bigger trial</strong> (more kids, more days, the full <a href="protocol.html">protocol</a>) if labelling passed and the notebook was right more often than wrong on enrolled kids. Otherwise write down what failed and stop before buying anything.</td></tr>
+</tbody></table></div>
+
+<h2 id="farm">Find a farm</h2>
+<ul><li>Kids born in the last 1 to 3 weeks, or due within a month.</li>
+<li>Kids already ear-tagged or otherwise identified, with a birth record that links each kid to its mother.</li>
+<li>An owner or worker who is in the pen anyway for routine care and can check tags with you.</li>
+<li>At least 4 kids. A twin pair is useful, because twins are the hardest case.</li></ul>
+<p>Give the owner the <a href="farm-request.html">farm request letter</a> (Arabic with an English copy). It explains the two visits and what is promised.</p>
+
+<h2 id="before">Before you go (the night before)</h2>
+<ol><li>Charge the phone. In its built-in voice recorder choose the highest quality setting. Turn off cloud sync for recordings.</li>
+<li><strong>Bench test at home.</strong> Record 10 seconds: quiet, one spoken word, quiet. Copy the file to the laptop, start the notebook with <code>node scripts/serve.cjs</code> and import the file in the field notebook. If it will not open, change the recorder’s format and try again before the visit.</li>
+<li>Print two <a href="call-log.html">call logs</a> (Day 1 and Day 2) and two copies of the <a href="farm-request.html">farm letter</a>. Pack a pencil and a watch or phone clock that shows seconds.</li></ol>
+
+<h2 id="day1">Day 1 (about 2 hours, during routine care)</h2>
+<ol><li>The owner signs the letter. Keep one copy each.</li>
+<li>With the worker, choose 4 kids. Write each kid’s code, tag and mother on the call log header, from the farm’s own record. Use codes, not the farm’s name.</li>
+<li>Choose one kid as the <strong>stranger</strong>, ideally not a twin of another chosen kid. Record nothing of it today.</li>
+<li>Stand where you would normally stand, about 1 to 2 m away. Keep <strong>each recording under 3 minutes</strong>: the notebook accepts at most 180 seconds and 20 MiB per file. Start a new recording when the kids are active and stop when they go quiet.</li>
+<li>Each time a kid calls, write the file, the time in the recording (mm:ss), which kid, and how sure you were: <strong>Sure / Maybe / Couldn’t tell</strong>. Tick overlap or noise when present.</li>
+<li>Aim for at least 5 calls marked <em>Sure</em> for each of the 3 enrolled kids. Never prompt a call. Count silence and failures too: how often there is no usable call matters.</li></ol>
+
+<h2 id="day2">Day 2 (a different day, 2 to 7 days later)</h2>
+<ol><li>Record the same 4 kids, including the stranger, the same way.</li>
+<li>Write which kid called on the <strong>fold-under strip</strong> at the right of the call log, then fold it under. The answer stays hidden until the notebook has guessed.</li></ol>
+
+<h2 id="after">After the visit, on the laptop</h2>
+<ol><li>Copy the recordings into a private folder <strong>outside the code folder</strong>, for example <code>Documents\kid-call-visits\visit-1</code>. Farm audio must never go into the code folder (it is copied to GitHub and to the nightly backup).</li>
+<li>Start the notebook: <code>node scripts/serve.cjs</code>, open <a href="http://127.0.0.1:8765/products/kid-call/#field">http://127.0.0.1:8765/products/kid-call/#field</a>.</li>
+<li><strong>Enroll</strong> the 3 kids, using Day 1 calls marked <em>Sure</em>. Enter the start and end seconds from the log.</li>
+<li><strong>Listen</strong> to each Day 2 call. Save the notebook’s answer first, <em>then</em> unfold the strip and record the true kid.</li>
+<li><strong>Export</strong> the notebook into the same private folder and run <code>node scripts/session-report.cjs &lt;export file&gt;</code> for the summary.</li></ol>
+
+<h2 id="decide">Decide</h2>
+<p>Apply the <a href="#answers">go / stop rules</a> above and write one short paragraph: what worked, what failed and what you will do next. If labelling failed, the next step is a better way to label calls, not a better microphone. If it passed, plan the bigger trial with the full <a href="protocol.html">protocol</a>.</p>
+<p><a href="call-log.html">Print the call log</a> · <a href="farm-request.html">Print the farm letter</a> · <a href="index.html">Field kit and recording tips</a></p></main><footer>Oasis Agritech · Kid Call research kit v1.0 · December 2026</footer></body></html>
