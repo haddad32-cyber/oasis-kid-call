@@ -4,11 +4,11 @@ const labDate = '2026-01-03T10:00:00Z';
 let audioContext, activeSound, round = 0, mystery;
 function plotWave(canvas, samples) {
   const ctx = canvas.getContext('2d'), w=canvas.width, h=canvas.height;
-  ctx.fillStyle='#0b2627'; ctx.fillRect(0,0,w,h);
-  ctx.strokeStyle='#264743'; ctx.beginPath();
+  ctx.fillStyle='#0f0c24'; ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle='#393153'; ctx.beginPath();
   for(let x=0;x<w;x+=40){ctx.moveTo(x,0);ctx.lineTo(x,h);}
   for(let y=h/2;y<h;y+=h/4){ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.moveTo(0,h-y);ctx.lineTo(w,h-y);}
-  ctx.stroke();ctx.strokeStyle='#b9ed85';ctx.beginPath();
+  ctx.stroke();ctx.strokeStyle='#f6a43a';ctx.beginPath();
   for(let x=0;x<w;x++){let lo=0,hi=0;
     for(let i=Math.floor(x*samples.length/w);i<(x+1)*samples.length/w && i<samples.length;i++){lo=Math.min(lo,samples[i]);hi=Math.max(hi,samples[i]);}
     ctx.moveTo(x,h*(.5-.46*hi));ctx.lineTo(x,h*(.5-.46*lo)+1);}
@@ -16,10 +16,10 @@ function plotWave(canvas, samples) {
 }
 function plotSpec(canvas, spectrum) {
   const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height,frames=spectrum.frames;
-  ctx.fillStyle='#0b2627';ctx.fillRect(0,0,w,h);
+  ctx.fillStyle='#0f0c24';ctx.fillRect(0,0,w,h);
   frames.forEach((frame,i)=>frame.forEach((db,j)=>{
     const v=Math.max(0,Math.min(1,(db+65)/65));
-    ctx.fillStyle='rgb('+Math.round(11+210*v*v)+','+Math.round(38+197*v)+','+Math.round(39+90*v)+')';
+    ctx.fillStyle='rgb('+Math.round(21+234*Math.min(1,v*1.5))+','+Math.round(18+203*v*v)+','+Math.round(46+92*Math.sin(Math.PI*v)+91*v*v)+')';
     ctx.fillRect(i*w/frames.length,h-(j+1)*h/frame.length,Math.ceil(w/frames.length),Math.ceil(h/frame.length));
   }));
 }
@@ -55,4 +55,4 @@ el('next').onclick=newRound;
 el('reveal').onclick=()=>{if(!el('guess').value){el('abStatus').textContent='Choose a voice first.';return;}
   el('abStatus').textContent=(el('guess').value===mystery?'Correct. ':'The other voice was closer. ')+'The generator used voice '+mystery+'. '+rankText(syntheticRank(KC.sample(mystery,round+10)));el('reveal').disabled=true;};
 el('challenge').onclick=()=>{const clip=KC.sample(el('case').value,31);listen(clip,el('case').selectedOptions[0].text);el('challengeOut').textContent=rankText(syntheticRank(clip));};
-plotWave(el('heroPlot'),KC.sample('B',11).samples);newRound();
+newRound();
