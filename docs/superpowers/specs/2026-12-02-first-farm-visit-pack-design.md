@@ -159,7 +159,7 @@ Written on the page before any visit. These are feasibility gates, not accuracy 
 - Must pass the existing link check in `tests/browser.cjs` and the engine tests.
 - Nothing published until Hicham approves: work on a branch, he reviews the printed pages
   locally, then he says yes to merging to `main` and to `npx wrangler deploy`.
-- Commit email `haddad32-cyber@users.noreply.github.com`.
+- Commit email `227237375+oasisagritech@users.noreply.github.com`.
 
 ## Left to the builder
 

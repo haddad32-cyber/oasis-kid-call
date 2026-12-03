@@ -46,12 +46,12 @@ Never commit partner audio, private exports, consent records or farm records (`p
 
 ## Owner and priorities (all Oasis Agritech projects)
 
-- Owner: Hicham Haddad (GitHub `haddad32-cyber`). He is not a programmer: explain in plain
+- Owner: Hicham Haddad (GitHub `oasisagritech`). He is not a programmer: explain in plain
   words and lead with what it means on the farm.
 - Projects are for Egyptian farms, built cheap and simple first, offline, with no paid cloud services.
 - Ask before anything public or outward: merging or pushing to `main`, deploying the website,
   changing GitHub settings, buying anything.
-- Commit email: `haddad32-cyber@users.noreply.github.com`. Never commit the personal email.
+- Commit email: `227237375+oasisagritech@users.noreply.github.com`. Never commit the personal email.
 
 ## Where things live
 

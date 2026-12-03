@@ -8,7 +8,7 @@ async function check(site, drumline) {
   const catalogPage = readFileSync(path.join(site, 'animal-monitoring/index.html'), 'utf8');
   assert.equal(catalogPage.match(/id="kid-call"/g)?.length, 1);
   assert.equal(catalogPage.match(/href="\.\.\/products\/kid-call\/"/g)?.length, 1);
-  assert.equal(catalogPage.match(/href="https:\/\/github.com\/haddad32-cyber\/oasis-kid-call"/g)?.length, 1);
+  assert.equal(catalogPage.match(/href="https:\/\/github.com\/oasisagritech\/oasis-kid-call"/g)?.length, 1);
   for (const id of ['fish', 'chickens', 'wool-ridge']) assert.ok(catalogPage.includes('id="' + id + '"'));
   const code = readFileSync(path.join(drumline, 'website/worker/src/index.js'), 'utf8');
   const worker = (await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'))).default;

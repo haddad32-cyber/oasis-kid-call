@@ -21,7 +21,7 @@ test('visit, call-log and farm-request pages exist with the kit title suffix', (
 
 test('every kit page nav lists visit, index, protocol, cards in that order', () => {
   for (const page of kitPages) {
-    const nav = read(path.join(kit, page)).match(/<nav aria-label="Research kit">([\s\S]*?)<\/nav>/);
+    const nav = read(path.join(kit, page)).match(/<nav class="oa-subnav" aria-label="In this project">([\s\S]*?)<\/nav>/);
     assert.ok(nav, `${page} has a kit nav`);
     const hrefs = [...nav[1].matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
     assert.deepEqual(hrefs, ['visit.html', 'index.html', 'protocol.html', 'cards.html'], page);
@@ -32,6 +32,7 @@ test('every relative href in kit pages points to an existing file', () => {
   for (const page of kitPages) {
     for (const [, href] of read(path.join(kit, page)).matchAll(/href="([^"]+)"/g)) {
       if (/^(https?:|mailto:|#)/.test(href)) continue;
+      if (href.startsWith('/')) continue; // shared site header and footer, served by the main oasisagritech.org Worker
       const target = path.resolve(kit, href.split('#')[0]);
       assert.ok(fs.existsSync(target), `${page} -> ${href}`);
     }
