@@ -4,3 +4,4 @@ private/
 kid-call-field-v1-*.json
 
 .wrangler/
+.superpowers*
